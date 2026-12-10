@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snowman Survival Site</title>
+    <style>
+        .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 61px;
+
+    margin-top: 50px;
+}
+.snowman{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+
+
+
+}
+.snowball{
+     border: 3px solid #c5dce9;
+    background: white;
+    border-radius: 50%;
+    
+
+
+
+}        @font-face {
+  font-family: 'Snowy-Regular';
+  src: url('Snowy-Regular.ttf') format('truetype');
+        }
+
+.stw {
+    color: blue;
+  font-family: 'Snowy-Regular', sans-serif;
+}
+    </style>
+</head>
+<body> 
+    <div class="container">
+    <div class="snowman">
+
+        <button class="snowball head" onclick="showTab('home')">
+            HOME
+        </button>
+        <button class="snowball middle" onclick="showTab('maps')">
+            MAPS
+        </button>
+        <button class="snowball bottom" onclick="showTab('items')">
+            ITEMs
+        </button>
+
+    </div>
+    <div class = "stuff">
+         <div id="home" class="tab">
+            <div class="stw">
+                <h1>Home</h1>
+                <p></p>
+            </div>
+         </div>
+          <div id="maps" class="tab">
+          </div>
+           <div id="items" class="tab">
+           </div>
+    </div>
+</body>
+</html>
