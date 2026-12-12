@@ -13,6 +13,28 @@
 
     margin-top: 50px;
 }
+.snowflake {
+    position: absolute;
+    background: white;
+    border-radius:    50%;
+    animation: fall 1.5s ease-in forwards;
+}
+@keyframes fall{
+    0%{
+         transform: translateY(-10px);
+        opacity: 0;
+    }
+    30%{
+        opacity:1
+    }
+    100%{
+
+
+         transform: translateY(350px);
+        opacity: 0;
+
+    }
+}
 .snowman{
     display: flex;
     flex-direction:column;
@@ -226,7 +248,7 @@ body{
                   <ul>Top unique tips for a snowman:
                     <li>Search the presents regularly</li>
                     <li>Stay away from the other snowmen. It's a small map, try to cover the area whole.</li>
-                    <li></li>
+                    <li>Leave a snowball at hiding spot exits.</li>
                 </ul>
             </details>
             <details>
@@ -300,6 +322,24 @@ body{
         });
             document.getElementById(tabName).style.display = "block";
     }
+    function  makeSnow(){
+
+
+        const snow = document.getElementById("snow");
+
+
+
+
+
+
+
+
+
+        snow.innerHTML = "";
+        
+
+
+    }
     </script>
-</body>
+<div id="snow"></div></body>
 </html>
