@@ -58,6 +58,25 @@
 .head {
     width: 100px;
     height: 100px;
+    position: relative;
+
+}
+.head::before {
+    content: "●           ●";
+    position: absolute;
+    top: 22px;
+    left: 29px
+
+}
+.head::after {
+    content: "";
+    position: absolute;
+    top: 55px;
+    left: 43px;
+     border-top: 7px solid transparent;
+        border-bottom: 7px solid transparent;
+     border-left: 22px solid orange;
+     transform: rotate(-10deg);
 }
 .middle {
     width: 140px;
@@ -115,8 +134,8 @@ body{
             <div class="stw">
                 <h1>Home</h1>
                 <p>Snowman Survival is a minigame featured yearly in the Cubecraft Minecraft server.</p>
-                <p>It is quite niche, and that I what I like about it! #make cool niche sites</p>
-                <p>This website serves as a virtual and unoficcial guide for this game. If you don't understand the tips, then they may be too advanced. But I will try to make it understandable. I just want a place to put my ideas together.</p>
+                <p>It is quite niche, and that is what I like about it! #make cool niche sites</p>
+                <p>This website serves as a virtual and unofficial guide for this game. If you don't understand the tips, then they may be too advanced. But I will try to make it understandable. I just want a place to put my ideas together.</p>
             </div>
          </div>
          <div class="stw">
@@ -135,7 +154,7 @@ body{
                 </ul>
                  <ul>Top unique tips for a survivor:
                     <li>How to get down to the second layer of the inner chimney: Jump from the top of the ladder. Once you pass the first layer, shift and press against the walls.</li>
-                    <li>Try to loop around in an upredicatble pattern around the map</li>
+                    <li>Try to loop around in an upredictable pattern around the map</li>
                     <li>Never hide near an entrance in the house.</li>
                 
                 </ul>
@@ -154,7 +173,7 @@ body{
                  <ul>Best hiding spots:
                     <li>Climb the ladder area, shift along the ladders, and climb onto the side area.</li>
                     <li>In the purple factory pit</li>
-                    <li>Climb up the stairs, go into a the purple box where there is a hole in the ground underneath.</li>
+                    <li>Climb up the stairs, go into the purple box where there is a hole in the ground underneath.</li>
                     
                 </ul>
                  <ul>Top unique tips for a survivor:
@@ -165,7 +184,7 @@ body{
                 <ul>Top unique tips for a snowman:
                     <li>Don't waste your time climbing up and down stairs. Choose upstairs or downstairs.</li>
                     <li>Hang out near the entrances of the stairs so people can't escape.</li>
-                    <li></li>
+                    
                 </ul>
 
 
@@ -182,7 +201,7 @@ body{
                  <ul>Top unique tips for a survivor:
                     <li>Run.</li>
                     <li>Not super related to the mini game, but this is a great place to practice high risk and exciting parkour</li>
-                    <li>If you know how, trip the snowman up. This is a very open map, not much of a spot to hide. The best bet is to confuse them and turn around in different directions to they never know your next move. </li>
+                    <li>If you know how, trip the snowman up. This is a very open map, not much of a spot to hide. The best bet is to confuse them and turn around in different directions so they never know your next move. </li>
                 </ul>
                    <ul>Top unique tip for a snowman:
                     <li>Many survivors resort to running around the outskirts of the map. Look for them there. Have fun now!</li>
@@ -221,8 +240,8 @@ body{
                 </ul>
                  <ul>Top unique tips for a survivor:
                     <li>Move present from present, and try to leap around back and forth.</li>
-                    <li>Use the tunnels if you make it to the bottom layer. (Which is not reccomended anyway)</li>
-                    <li>If only a few seconds remain and you get cornered on a present, hold your ground rather than making a risk y jump into open fire—you only need to outlast the timer.</li>
+                    <li>Use the tunnels if you make it to the bottom layer. (Which is not recommended anyway)</li>
+                    <li>If only a few seconds remain and you get cornered on a present, hold your ground rather than making a risky jump into open fire—you only need to outlast the timer.</li>
                 </ul>
                   <ul>Top unique tips for a snowman:
                     <li>Climb the pile of presents in the middle. Many players go here, and it is an amazing way to figure out where the other survivors are hiding.</li>
@@ -324,7 +343,7 @@ body{
                     Shield
                 </summary>
                 <p>
-                    -Watch out for wall ricochets from the snwball that bounched off of your shield.
+                    -Watch out for wall ricochets from the snwball that bounced off of your shield.
                     -Bait snowmen into throwing early.
                     -Don't rely on it against melee rushes from all around.
                 </p>
@@ -354,7 +373,7 @@ body{
                     Speed and Jump Boost
                 </summary>
                 <p>
-                    -It's good to note that you can have these at the same time as eachother and other power-ups.
+                    -It's good to note that you can have these at the same time as each other and other power-ups.
                         
                 
                 
@@ -404,6 +423,22 @@ snow.appendChild(flake);
 
 
     }
+    document.addEventListener("mousemove", e=>{
+        let s = document.createElement("span");
+        if (Math.random() > 0.3) return;
+
+
+
+          s.innerHTML = "❄";
+    s.style.position = "fixed";
+    s.style.left =e.clientX + "px";
+    s.style.top = e.clientY + "px";
+    s.style.pointerEvents = "none";
+    document.body.appendChild(s);
+    setTimeout(() => s.remove(), 600);
+    
+    })
+    
     </script>
 <div id="snow"></div></body>
 </html>
