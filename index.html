@@ -277,6 +277,7 @@ body{
          </div>
          <div class="stw">
            <div id="items" class="tab">
+            <h1>My top tip(s) for each power-up!</h1>
             <details>
                 <summary>
                     Snowman Stabber
@@ -301,16 +302,30 @@ body{
                 </summary>
                 <p>
                - Place an instant wall at the top of a ladder when a snowman comes.
+               -Sometimes it's worth trying to pull off a glitch to teleport to the summit of the wall.
+               -Keep it hidden until needed to use .
+
             </p></details>
              <details>
                 <summary>
                     Leap
                 </summary>
+                
             </details>
              <details>
                 <summary>
                     Speed and Jump Boost
                 </summary>
+                <p>
+                    -It's good to note that you can have these at the same time as eachother and other power-ups.
+                        
+                
+                
+                -It's not worth leaving your hiding spot for this.
+                -If you are being chased, a jumpboost can be more helpful than a speed boost because you can leap where a snowman can't in a short time. But ideally, tak both.
+
+                
+                -</p>
             </details>
            </div>
          </div>
@@ -321,6 +336,7 @@ body{
         tab.style.display = "none";
         });
             document.getElementById(tabName).style.display = "block";
+            makeSnow();
     }
     function  makeSnow(){
 
@@ -336,8 +352,16 @@ body{
 
 
         snow.innerHTML = "";
-        for (let i = 0; i < 30; i++) {
-            
+        for (let i = 0; i < 100; i++) {
+            let flake = document.createElement("div");
+            flake.className = "snowflake";
+            flake.style.left = Math.random()* 100 + "%";
+            flake.style.top = Math.random() * 100 +"px";
+            let size = Math.random() * 6 + 3;
+
+            flake.style.width = size + "px";
+            flake.style.height = size + "px";
+snow.appendChild(flake);
         }
 
 
